@@ -1,0 +1,360 @@
+{
+  "id": "topic-1779515896510",
+  "title": "Cell Biology Basics",
+  "summary": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms. A cell is the smallest unit of life that can replicate independently, and cells are often called the \"building blocks of life. The Cell Membrane The cell membrane, also known as the plasma membrane, is a double layer of lipids and proteins that surrounds a cell and separates the cytoplasm (the contents of the cell) from its surrounding environment. It is selectively permeable, which means it allows only certain molecules to enter and exit. The Nucleus The nucleus is a membrane-bound organelle found in eukaryotic cells.",
+  "hierarchy": {
+    "name": "Cell Biology Basics",
+    "children": [
+      {
+        "name": "cells Framework",
+        "description": "Detailed study and principles surrounding cells."
+      },
+      {
+        "name": "membrane Framework",
+        "description": "Detailed study and principles surrounding membrane."
+      },
+      {
+        "name": "molecules Framework",
+        "description": "Detailed study and principles surrounding molecules."
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "id": "concept-1",
+      "name": "cells",
+      "definition": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "importance": "High",
+      "subtopics": [
+        "cells Framework"
+      ]
+    },
+    {
+      "id": "concept-2",
+      "name": "membrane",
+      "definition": "The Cell Membrane The cell membrane, also known as the plasma membrane, is a double layer of lipids and proteins that surrounds a cell and separates the cytoplasm (the contents of the cell) from its surrounding environment",
+      "importance": "Medium",
+      "subtopics": [
+        "membrane Framework"
+      ]
+    },
+    {
+      "id": "concept-3",
+      "name": "molecules",
+      "definition": "It is selectively permeable, which means it allows only certain molecules to enter and exit",
+      "importance": "Low",
+      "subtopics": [
+        "molecules Framework"
+      ]
+    },
+    {
+      "id": "concept-4",
+      "name": "found",
+      "definition": "The Nucleus The nucleus is a membrane-bound organelle found in eukaryotic cells",
+      "importance": "High",
+      "subtopics": [
+        "cells Framework"
+      ]
+    },
+    {
+      "id": "concept-5",
+      "name": "biological",
+      "definition": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "importance": "Medium",
+      "subtopics": [
+        "membrane Framework"
+      ]
+    },
+    {
+      "id": "concept-6",
+      "name": "known",
+      "definition": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "importance": "Low",
+      "subtopics": [
+        "molecules Framework"
+      ]
+    },
+    {
+      "id": "concept-7",
+      "name": "living",
+      "definition": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "importance": "High",
+      "subtopics": [
+        "cells Framework"
+      ]
+    },
+    {
+      "id": "concept-8",
+      "name": "organisms",
+      "definition": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "importance": "Medium",
+      "subtopics": [
+        "membrane Framework"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-0-1",
+      "front": "What is the definition of cells?",
+      "back": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "conceptId": "concept-1"
+    },
+    {
+      "id": "fc-0-2",
+      "front": "Why is cells considered important in Cell Biology Basics?",
+      "back": "It is classified as a High importance concept and forms the backbone of the cells Framework subtopic.",
+      "conceptId": "concept-1"
+    },
+    {
+      "id": "fc-1-1",
+      "front": "What is the definition of membrane?",
+      "back": "The Cell Membrane The cell membrane, also known as the plasma membrane, is a double layer of lipids and proteins that surrounds a cell and separates the cytoplasm (the contents of the cell) from its surrounding environment",
+      "conceptId": "concept-2"
+    },
+    {
+      "id": "fc-1-2",
+      "front": "Why is membrane considered important in Cell Biology Basics?",
+      "back": "It is classified as a Medium importance concept and forms the backbone of the membrane Framework subtopic.",
+      "conceptId": "concept-2"
+    },
+    {
+      "id": "fc-2-1",
+      "front": "What is the definition of molecules?",
+      "back": "It is selectively permeable, which means it allows only certain molecules to enter and exit",
+      "conceptId": "concept-3"
+    },
+    {
+      "id": "fc-2-2",
+      "front": "Why is molecules considered important in Cell Biology Basics?",
+      "back": "It is classified as a Low importance concept and forms the backbone of the molecules Framework subtopic.",
+      "conceptId": "concept-3"
+    },
+    {
+      "id": "fc-3-1",
+      "front": "What is the definition of found?",
+      "back": "The Nucleus The nucleus is a membrane-bound organelle found in eukaryotic cells",
+      "conceptId": "concept-4"
+    },
+    {
+      "id": "fc-3-2",
+      "front": "Why is found considered important in Cell Biology Basics?",
+      "back": "It is classified as a High importance concept and forms the backbone of the cells Framework subtopic.",
+      "conceptId": "concept-4"
+    },
+    {
+      "id": "fc-4-1",
+      "front": "What is the definition of biological?",
+      "back": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "conceptId": "concept-5"
+    },
+    {
+      "id": "fc-4-2",
+      "front": "Why is biological considered important in Cell Biology Basics?",
+      "back": "It is classified as a Medium importance concept and forms the backbone of the membrane Framework subtopic.",
+      "conceptId": "concept-5"
+    },
+    {
+      "id": "fc-5-1",
+      "front": "What is the definition of known?",
+      "back": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "conceptId": "concept-6"
+    },
+    {
+      "id": "fc-5-2",
+      "front": "Why is known considered important in Cell Biology Basics?",
+      "back": "It is classified as a Low importance concept and forms the backbone of the molecules Framework subtopic.",
+      "conceptId": "concept-6"
+    },
+    {
+      "id": "fc-6-1",
+      "front": "What is the definition of living?",
+      "back": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "conceptId": "concept-7"
+    },
+    {
+      "id": "fc-6-2",
+      "front": "Why is living considered important in Cell Biology Basics?",
+      "back": "It is classified as a High importance concept and forms the backbone of the cells Framework subtopic.",
+      "conceptId": "concept-7"
+    },
+    {
+      "id": "fc-7-1",
+      "front": "What is the definition of organisms?",
+      "back": "# Cell Biology and Organelles Cells are the basic structural, functional, and biological units of all known living organisms",
+      "conceptId": "concept-8"
+    },
+    {
+      "id": "fc-7-2",
+      "front": "Why is organisms considered important in Cell Biology Basics?",
+      "back": "It is classified as a Medium importance concept and forms the backbone of the membrane Framework subtopic.",
+      "conceptId": "concept-8"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "root",
+        "label": "Cell Biology Basics",
+        "type": "topic",
+        "val": 20
+      },
+      {
+        "id": "sub-0",
+        "label": "cells Framework",
+        "type": "subtopic",
+        "val": 14
+      },
+      {
+        "id": "concept-1",
+        "label": "cells",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "concept-4",
+        "label": "found",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "concept-7",
+        "label": "living",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "sub-1",
+        "label": "membrane Framework",
+        "type": "subtopic",
+        "val": 14
+      },
+      {
+        "id": "concept-2",
+        "label": "membrane",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "concept-5",
+        "label": "biological",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "concept-8",
+        "label": "organisms",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "sub-2",
+        "label": "molecules Framework",
+        "type": "subtopic",
+        "val": 14
+      },
+      {
+        "id": "concept-3",
+        "label": "molecules",
+        "type": "concept",
+        "val": 10
+      },
+      {
+        "id": "concept-6",
+        "label": "known",
+        "type": "concept",
+        "val": 10
+      }
+    ],
+    "links": [
+      {
+        "source": "root",
+        "target": "sub-0",
+        "label": "has_subtopic"
+      },
+      {
+        "source": "sub-0",
+        "target": "concept-1",
+        "label": "contains"
+      },
+      {
+        "source": "sub-0",
+        "target": "concept-4",
+        "label": "contains"
+      },
+      {
+        "source": "sub-0",
+        "target": "concept-7",
+        "label": "contains"
+      },
+      {
+        "source": "root",
+        "target": "sub-1",
+        "label": "has_subtopic"
+      },
+      {
+        "source": "sub-1",
+        "target": "concept-2",
+        "label": "contains"
+      },
+      {
+        "source": "sub-1",
+        "target": "concept-5",
+        "label": "contains"
+      },
+      {
+        "source": "sub-1",
+        "target": "concept-8",
+        "label": "contains"
+      },
+      {
+        "source": "root",
+        "target": "sub-2",
+        "label": "has_subtopic"
+      },
+      {
+        "source": "sub-2",
+        "target": "concept-3",
+        "label": "contains"
+      },
+      {
+        "source": "sub-2",
+        "target": "concept-6",
+        "label": "contains"
+      }
+    ]
+  },
+  "learningPath": [
+    {
+      "step": 1,
+      "title": "Introduction to Cell Biology Basics",
+      "description": "Understand the fundamental layout and baseline knowledge.",
+      "concepts": [
+        "concept-1"
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Core Frameworks of cells",
+      "description": "Dive deep into the primary components and structural design.",
+      "concepts": [
+        "concept-2",
+        "concept-3"
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Synthesis & Mastery",
+      "description": "Review advanced interactions and run final self-assessments using the generated flashcards.",
+      "concepts": [
+        "concept-4",
+        "concept-5",
+        "concept-6",
+        "concept-7",
+        "concept-8"
+      ]
+    }
+  ],
+  "createdAt": "2026-05-23T05:58:16.510Z",
+  "sourceType": "Text Document"
+}

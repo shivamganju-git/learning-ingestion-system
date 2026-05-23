@@ -1,0 +1,115 @@
+{
+  "id": "topic-sample1",
+  "title": "Artificial Neural Networks Foundations",
+  "summary": "# Artificial Neural Networks (ANN)\n\nAn **Artificial Neural Network** is a computational model inspired by the biological structure of the human brain. It forms the backbone of modern **Deep Learning** algorithms.\n\n## 1. Network Architecture\n\nA network is constructed from layers of interconnected nodes:\n* **Input Layer**: Receives the raw features from the data.\n* **Hidden Layer(s)**: Processes features by extracting abstract representations.\n* **Output Layer**: Yields the final prediction (e.g., class probabilities).\n\n## 2. Activation Functions\n\nActivation functions introduce non-linear properties to the network, enabling it to learn complex patterns instead of simple linear mappings:\n* **Sigmoid**: Maps inputs to a value between `0` and `1` (useful for binary classification).\n* **ReLU (Rectified Linear Unit)**: Maps negative inputs to `0` and positive inputs to themselves ($f(x) = \\max(0, x)$). It helps mitigate the **vanishing gradient problem**.\n\n## 3. Backpropagation\n\n**Backpropagation** is the training engine of ANNs. It computes the gradient of the loss function with respect to the network weights using the **Chain Rule** from calculus, propagating error backward from the output layer to update inputs via **Gradient Descent**.",
+  "hierarchy": {
+    "name": "Neural Networks",
+    "children": [
+      {
+        "name": "Architectural Layout",
+        "description": "The layer-wise layout of input, hidden, and output units."
+      },
+      {
+        "name": "Non-linear Activation",
+        "description": "Functions that decide node output thresholds and inject non-linearity."
+      },
+      {
+        "name": "Weight Training",
+        "description": "Techniques to update network weights based on output errors."
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "id": "concept-1",
+      "name": "Perceptrons",
+      "definition": "The simplest form of a neural network node that computes a weighted sum of inputs and applies a step function.",
+      "importance": "High",
+      "subtopics": ["Architectural Layout"]
+    },
+    {
+      "id": "concept-2",
+      "name": "Vanishing Gradients",
+      "definition": "A phenomenon during training where gradients shrink exponentially, causing early layers to update extremely slowly.",
+      "importance": "Medium",
+      "subtopics": ["Non-linear Activation"]
+    },
+    {
+      "id": "concept-3",
+      "name": "ReLU activation",
+      "definition": "A piecewise linear function f(x) = max(0, x) that allows models to train faster by preserving gradient flow.",
+      "importance": "High",
+      "subtopics": ["Non-linear Activation"]
+    },
+    {
+      "id": "concept-4",
+      "name": "Backpropagation",
+      "definition": "The algorithm that calculates parameter gradients by stepping backward through the mathematical nodes using chain rule.",
+      "importance": "High",
+      "subtopics": ["Weight Training"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-1",
+      "front": "What is the primary function of an activation function in a neural network?",
+      "back": "To introduce non-linearity, allowing the network to learn complex mathematical borders and multi-dimensional patterns.",
+      "conceptId": "concept-3"
+    },
+    {
+      "id": "fc-2",
+      "front": "How does the Rectified Linear Unit (ReLU) help resolve vanishing gradients?",
+      "back": "For positive inputs, the gradient of ReLU is always 1, preventing the gradient multiplier from decaying exponentially across deep networks.",
+      "conceptId": "concept-3"
+    },
+    {
+      "id": "fc-3",
+      "front": "Explain the role of the Chain Rule in backpropagation.",
+      "back": "It calculates the derivative of the global loss function with respect to individual weights by multiplying local derivatives step by step backwards.",
+      "conceptId": "concept-4"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      { "id": "root", "label": "Artificial Neural Networks Foundations", "type": "topic", "val": 20 },
+      { "id": "sub-0", "label": "Architectural Layout", "type": "subtopic", "val": 14 },
+      { "id": "sub-1", "label": "Non-linear Activation", "type": "subtopic", "val": 14 },
+      { "id": "sub-2", "label": "Weight Training", "type": "subtopic", "val": 14 },
+      { "id": "concept-1", "label": "Perceptrons", "type": "concept", "val": 10 },
+      { "id": "concept-2", "label": "Vanishing Gradients", "type": "concept", "val": 10 },
+      { "id": "concept-3", "label": "ReLU activation", "type": "concept", "val": 10 },
+      { "id": "concept-4", "label": "Backpropagation", "type": "concept", "val": 10 }
+    ],
+    "links": [
+      { "source": "root", "target": "sub-0", "label": "has_subtopic" },
+      { "source": "root", "target": "sub-1", "label": "has_subtopic" },
+      { "source": "root", "target": "sub-2", "label": "has_subtopic" },
+      { "source": "sub-0", "target": "concept-1", "label": "contains" },
+      { "source": "sub-1", "target": "concept-2", "label": "contains" },
+      { "source": "sub-1", "target": "concept-3", "label": "contains" },
+      { "source": "sub-2", "target": "concept-4", "label": "contains" }
+    ]
+  },
+  "learningPath": [
+    {
+      "step": 1,
+      "title": "Perceptron Frameworks",
+      "description": "Study how biological neurons map to weighted computational networks.",
+      "concepts": ["concept-1"]
+    },
+    {
+      "step": 2,
+      "title": "Activation Scaling",
+      "description": "Understand non-linear maps, sigmoid limits, and ReLU threshold benefits.",
+      "concepts": ["concept-2", "concept-3"]
+    },
+    {
+      "step": 3,
+      "title": "Error Backpropagation",
+      "description": "Master derivative chains and gradient descents to train weight layers.",
+      "concepts": ["concept-4"]
+    }
+  ],
+  "createdAt": "2026-05-23T11:05:00.000Z",
+  "sourceType": "Document"
+}

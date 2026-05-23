@@ -1,0 +1,115 @@
+{
+  "id": "topic-sample2",
+  "title": "Quantum Computing Foundations",
+  "summary": "# Quantum Computing Foundations\n\n**Quantum Computing** leverages the unique properties of quantum mechanics to process information in ways classical computers cannot. It offers exponential speedups for specialized problems like factorization and molecule simulation.\n\n## 1. Qubit Mechanics\n\nUnlike classical bits which exist strictly as `0` or `1`, a quantum bit (**qubit**) can exist in a linear combination of both states simultaneously. This state is represented using Dirac notation as:\n\n$$|\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle$$\n\nwhere $\\alpha$ and $\\beta$ are complex numbers satisfying $|\\alpha|^2 + |\\beta|^2 = 1$.\n\n## 2. Hadamard Operators\n\nQuantum operations are performed using quantum gates. The **Hadamard Gate (H-Gate)** acts on a single qubit, mapping the basis states to symmetric superpositions:\n\n* $|0\\rangle \\rightarrow \\frac{|0\\rangle + |1\\rangle}{\\sqrt{2}}$\n* $|1\\rangle \\rightarrow \\frac{|0\\rangle - |1\\rangle}{\\sqrt{2}}$\n\nThis is the fundamental operation used to put qubits in superposition.\n\n## 3. Quantum Entanglement\n\n**Entanglement** is a phenomenon where two or more particles become correlated such that the state of one particle cannot be described independently of the state of the other, even when separated by lightyears. Measuring one qubit instantly determines the outcome of the other.",
+  "hierarchy": {
+    "name": "Quantum Info",
+    "children": [
+      {
+        "name": "State Superposition",
+        "description": "The physics of superposition and qubit state notation."
+      },
+      {
+        "name": "Quantum Logic Gates",
+        "description": "Matrix operations that manipulate qubit wave phases."
+      },
+      {
+        "name": "Entangled States",
+        "description": "Multi-qubit correlation systems like Bell states."
+      }
+    ]
+  },
+  "concepts": [
+    {
+      "id": "qconcept-1",
+      "name": "Qubits",
+      "definition": "The basic physical unit of quantum information that uses superposition to hold complex probability vectors.",
+      "importance": "High",
+      "subtopics": ["State Superposition"]
+    },
+    {
+      "id": "qconcept-2",
+      "name": "Superposition",
+      "definition": "A principle where physical systems can exist in multiple configuration states simultaneously until observed.",
+      "importance": "High",
+      "subtopics": ["State Superposition"]
+    },
+    {
+      "id": "qconcept-3",
+      "name": "Hadamard Gate",
+      "definition": "A logic gate that transforms a definite bit state into a 50/50 superposition of states.",
+      "importance": "Medium",
+      "subtopics": ["Quantum Logic Gates"]
+    },
+    {
+      "id": "qconcept-4",
+      "name": "Quantum Entanglement",
+      "definition": "An inseparable physical connection between particles where measurement of one dictates the properties of the other.",
+      "importance": "High",
+      "subtopics": ["Entangled States"]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "qfc-1",
+      "front": "What does a Hadamard gate do to a qubit in state |0>?",
+      "back": "It creates a symmetric superposition state where measuring the qubit has a 50% probability of yielding 0 and 50% probability of yielding 1.",
+      "conceptId": "qconcept-3"
+    },
+    {
+      "id": "qfc-2",
+      "front": "Describe the mathematical condition for normalization of qubit states.",
+      "back": "The sum of the squared magnitudes of the probability amplitudes must equal 1, representing that the qubit must collapse to some valid state upon measurement.",
+      "conceptId": "qconcept-1"
+    },
+    {
+      "id": "qfc-3",
+      "front": "Why is measurement critical in quantum mechanics?",
+      "back": "It destroys superposition, forcing the wave function to collapse into one of the discrete basis states (|0> or |1>).",
+      "conceptId": "qconcept-2"
+    }
+  ],
+  "graph": {
+    "nodes": [
+      { "id": "root", "label": "Quantum Computing Foundations", "type": "topic", "val": 20 },
+      { "id": "qsub-0", "label": "State Superposition", "type": "subtopic", "val": 14 },
+      { "id": "qsub-1", "label": "Quantum Logic Gates", "type": "subtopic", "val": 14 },
+      { "id": "qsub-2", "label": "Entangled States", "type": "subtopic", "val": 14 },
+      { "id": "qconcept-1", "label": "Qubits", "type": "concept", "val": 10 },
+      { "id": "qconcept-2", "label": "Superposition", "type": "concept", "val": 10 },
+      { "id": "qconcept-3", "label": "Hadamard Gate", "type": "concept", "val": 10 },
+      { "id": "qconcept-4", "label": "Quantum Entanglement", "type": "concept", "val": 10 }
+    ],
+    "links": [
+      { "source": "root", "target": "qsub-0", "label": "has_subtopic" },
+      { "source": "root", "target": "qsub-1", "label": "has_subtopic" },
+      { "source": "root", "target": "qsub-2", "label": "has_subtopic" },
+      { "source": "qsub-0", "target": "qconcept-1", "label": "contains" },
+      { "source": "qsub-0", "target": "qconcept-2", "label": "contains" },
+      { "source": "qsub-1", "target": "qconcept-3", "label": "contains" },
+      { "source": "qsub-2", "target": "qconcept-4", "label": "contains" }
+    ]
+  },
+  "learningPath": [
+    {
+      "step": 1,
+      "title": "Quantum Qubit Space",
+      "description": "Understand Dirac notation, basis vectors, and probability amplitudes.",
+      "concepts": ["qconcept-1", "qconcept-2"]
+    },
+    {
+      "step": 2,
+      "title": "Operators & Matrices",
+      "description": "Learn to multiply state vectors with Hadamard matrices to change phases.",
+      "concepts": ["qconcept-3"]
+    },
+    {
+      "step": 3,
+      "title": "Spooky Correlation",
+      "description": "Model multi-qubit tensor products and inspect Bell states correlation parameters.",
+      "concepts": ["qconcept-4"]
+    }
+  ],
+  "createdAt": "2026-05-23T11:10:00.000Z",
+  "sourceType": "PDF"
+}
